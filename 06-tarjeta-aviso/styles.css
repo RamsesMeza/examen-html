@@ -1,0 +1,35 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 40px 16px;
+  background-color: #f1f4f8;
+  color: #20314b;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  margin: 0 0 14px;
+  font-size: 24px;
+}
+
+.aviso {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  max-width: 420px;
+  margin: 0 auto;
+  padding: 24px;
+  border: 1px solid #e4bf68;
+  border-radius: 12px;
+  background-color: #fff4d7;
+  color: #583e10;
+}
+
+.aviso h1,
+.aviso p {
+  margin: 0;
+}

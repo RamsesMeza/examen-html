@@ -1,0 +1,41 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 40px 16px;
+  background-color: #f1f4f8;
+  color: #20314b;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  margin: 0 0 14px;
+  font-size: 24px;
+}
+
+.coleccion {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 24px;
+  border: 1px solid #d8dfce;
+  border-radius: 16px;
+  background-color: #ffffff;
+}
+
+.galeria {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.galeria img {
+  width: 180px;
+  min-width: 0;
+  max-width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+}

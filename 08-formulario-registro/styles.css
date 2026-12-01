@@ -1,0 +1,66 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 40px 16px;
+  background-color: #f1f4f8;
+  color: #20314b;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  margin: 0 0 14px;
+  font-size: 24px;
+}
+
+.tarjeta {
+  max-width: 440px;
+  margin: 0 auto;
+  padding: 24px;
+  border: 1px solid #d4e2d4;
+  border-radius: 16px;
+  background-color: #ffffff;
+}
+
+.formulario,
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.formulario {
+  gap: 16px;
+}
+
+.contacto {
+  display: flex;
+  flex-direction: row;
+  gap: 16px;
+}
+
+.contacto .campo {
+  flex: 1;
+  min-width: 0;
+}
+
+.campo input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #6e8a70;
+  border-radius: 6px;
+  background-color: #ffffff;
+  font: inherit;
+}
+
+.formulario button {
+  align-self: flex-start;
+  padding: 10px 16px;
+  border: 1px solid #27583e;
+  border-radius: 6px;
+  background-color: #27583e;
+  color: #ffffff;
+  font: inherit;
+}

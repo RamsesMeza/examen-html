@@ -1,0 +1,6 @@
+# Publicar únicamente el material del alumno.
+/*
+!/.gitignore
+!/README.md
+!/[0-9][0-9]-*/
+!/recursos/

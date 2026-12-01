@@ -1,0 +1,41 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 40px 16px;
+  background-color: #f1f4f8;
+  color: #20314b;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  margin: 0 0 14px;
+  font-size: 24px;
+}
+
+.producto {
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 24px;
+  border-radius: 14px;
+  background-color: #ffffff;
+}
+
+.compra {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 8px;
+  padding-top: 12px;
+  border-top: 1px solid #e9d8cd;
+}
+
+.precio {
+  margin: 0;
+  color: #7b351d;
+  font-size: 18px;
+  font-weight: bold;
+}
