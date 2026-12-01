@@ -19,7 +19,7 @@ Antes de la entrevista, descarga y extrae este repositorio. Abre la carpeta comp
 
 ## Entrevista de 10 minutos
 
-El docente elegirá una carpeta y te indicará qué cambiar en el HTML, cómo redistribuir los elementos con Flexbox y qué ajuste de estilo aplicar. Al terminar, guarda los archivos, recarga el navegador y explica qué contenedor y qué propiedades de Flexbox modificaste.
+El docente elegirá una carpeta y te indicará qué cambiar en el HTML, cómo redistribuir los elementos con Flexbox y qué ajuste de estilo aplicar. Al terminar, guarda los archivos, recarga el navegador para comprobar que el componente funciona y explica qué cambiaste en el HTML y el CSS, qué contenedor y propiedades de Flexbox modificaste y por qué.
 
 Para prepararte, identifica en cada ejercicio el contenedor flexible y sus elementos directos. Prueba cambios en la dirección, la alineación, la distribución del espacio y la separación. También puedes practicar con colores, tipografía, bordes, espacio interior y `:hover`.
 
@@ -27,11 +27,12 @@ Para prepararte, identifica en cada ejercicio el contenedor flexible y sus eleme
 
 | Criterio | Puntos |
 | --- | ---: |
-| Flexbox | 4 |
+| Explicación de los cambios | 3 |
+| Flexbox | 2 |
 | Estructura HTML | 2 |
-| Estilo visual | 2 |
-| Comprobación en el navegador | 1 |
-| Explicación del cambio | 1 |
+| Estilos CSS | 2 |
+| Funcionamiento en el navegador | 1 |
+| **Total** | **10** |
 
 Los iconos son de [Ionicons 7.4.0](https://github.com/ionic-team/ionicons/tree/v7.4.0/src/svg). Están incluidos en una [hoja de estilos local](./recursos/ionicons/iconos.css) y usan la propiedad `color`. Consulta su [licencia MIT](./recursos/ionicons/LICENSE).
 # examen-html
