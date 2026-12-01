@@ -23,6 +23,22 @@ El docente elegirá una carpeta y te indicará qué cambiar en el HTML, cómo re
 
 Para prepararte, identifica en cada ejercicio el contenedor flexible y sus elementos directos. Prueba cambios en la dirección, la alineación, la distribución del espacio y la separación. También puedes practicar con colores, tipografía, bordes, espacio interior y `:hover`.
 
+## Ejemplo de examen
+
+### 08 · Formulario de registro
+
+La imagen muestra cómo se ve el formulario antes de los cambios.
+
+![Formulario Registro al taller con los campos Nombre y Correo y el botón Registrarme](./08-formulario-registro/captura.png)
+
+Abre la carpeta `08-formulario-registro` y realiza estos cambios durante la entrevista.
+
+1. **HTML.** Agrega un campo de teléfono después del correo, dentro de `.contacto`. Asocia la etiqueta «Teléfono» a su campo de tipo `tel`.
+2. **Flexbox.** Coloca el correo y el teléfono uno debajo del otro con 12 píxeles de separación.
+3. **CSS.** Cambia el fondo y el borde del botón «Registrarme» a azul oscuro y conserva el texto blanco.
+4. **Funcionamiento.** Guarda los archivos, recarga el navegador y comprueba que puedes escribir en los tres campos y que los cambios se ven como se pidió.
+5. **Explicación.** Explica cómo vinculaste la etiqueta con el campo nuevo, por qué los cambios de Flexbox colocan los campos en columna y qué regla controla el aspecto del botón.
+
 ## Evaluación
 
 | Criterio | Puntos |
