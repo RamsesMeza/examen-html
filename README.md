@@ -19,19 +19,17 @@ Antes de la entrevista, descarga y extrae este repositorio. Abre la carpeta comp
 
 ## Entrevista de 10 minutos
 
-El docente elegirá una carpeta y te indicará qué cambiar en el HTML, cómo redistribuir los elementos con Flexbox y qué ajuste de estilo aplicar. Al terminar, guarda los archivos, recarga el navegador para comprobar que el componente funciona y explica qué cambiaste en el HTML y el CSS, qué contenedor y propiedades de Flexbox modificaste y por qué.
+El docente elegirá un componente y te indicará qué cambiar en el HTML, cómo debe quedar la distribución con Flexbox y qué estilo ajustar en CSS.
 
-Para prepararte, identifica en cada ejercicio el contenedor flexible y sus elementos directos. Prueba cambios en la dirección, la alineación, la distribución del espacio y la separación. También puedes practicar con colores, tipografía, bordes, espacio interior y `:hover`.
+En esos 10 minutos, haz los cambios, guarda los archivos y recarga la página. Muestra el resultado en el navegador y explica qué cambiaste y por qué. Al explicar Flexbox, señala qué contenedor modificaste, qué propiedades usaste y cómo afectaron la distribución.
 
-## Ejemplo de examen
+Para prepararte, practica cómo identificar el contenedor flexible y sus elementos directos. Prueba cambios de dirección, alineación y separación.
 
-### 08 · Formulario de registro
+## Ejemplo de práctica · 08 Formulario de registro
 
-La imagen muestra cómo se ve el formulario antes de los cambios.
+Usa este ejemplo para practicar antes de la entrevista. La captura muestra el formulario inicial. Abre la carpeta `08-formulario-registro` y sigue las instrucciones debajo de la imagen.
 
 ![Formulario Registro al taller con los campos Nombre y Correo y el botón Registrarme](./08-formulario-registro/captura.png)
-
-Abre la carpeta `08-formulario-registro` y realiza estos cambios durante la entrevista.
 
 1. **HTML.** Agrega un campo de teléfono después del correo, dentro de `.contacto`. Asocia la etiqueta «Teléfono» a su campo de tipo `tel`.
 2. **Flexbox.** Coloca el correo y el teléfono uno debajo del otro con 12 píxeles de separación.
